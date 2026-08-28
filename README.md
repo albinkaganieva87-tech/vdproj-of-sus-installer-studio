@@ -1,2 +1,2 @@
 # vdproj-of-sus-installer-studio
-base config of all installers cretaed by SIS LTD
+base config of all installer wizards cretaed by SIS LTD
